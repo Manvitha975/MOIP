@@ -4,7 +4,7 @@
 
 MOIP (Maritime Operational Intelligence Platform) is an AI-powered solution that streamlines maritime operations through intelligent document processing, compliance assistance, workforce support, and operational insights.
 
-Developed as a Minimum Viable Product (MVP), MOIP demonstrates how AI can reduce manual effort, improve regulatory compliance, and enhance operational efficiency within modern smart ports. The MVP includes document processing, OCR-based extraction, AI-powered summarization, compliance support, multilingual workforce assistance, and dashboard-based monitoring. :contentReference[oaicite:1]{index=1}
+Developed as a Minimum Viable Product (MVP), MOIP demonstrates how AI can reduce manual effort, improve regulatory compliance, and enhance operational efficiency within modern smart ports. The MVP includes document processing, OCR-based extraction, AI-powered summarization, compliance support, multilingual workforce assistance, and dashboard-based monitoring. 
 
 ---
 
